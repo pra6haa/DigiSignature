@@ -1,0 +1,11 @@
+Note: 32 bit java is required to run the Digital Signature tool. Also, currently the tool will only run with "Epass 2003 Auto" USB token.
+
+1) Unzip the binaries.
+2) Open the DigiSignTool.bat file and set the path of 32 bit Java bin folder.
+3) Open command line.
+4) Change the directory to the folder where the tool has been unzipped.
+5) Run the following command:
+
+DigiSignTool.bat
+
+6) For a file in input folder, there will be a corresponsing signed file in the output folder.
